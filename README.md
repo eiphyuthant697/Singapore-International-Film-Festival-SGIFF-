@@ -13,48 +13,52 @@ The website was developed collaboratively by a team of three developers. I was r
 
 A significant part of my work involved converting provided HTML designs into reusable WordPress components using Advanced Custom Fields (ACF), developing custom PHP functionality, and implementing interactive website features.
 
-## My Contributions
+## The Pages I want to share from My Contributions
 
 ### 01. Explore Films
 
+<img src="Explore-Films.png">
+
 **Page:** https://sgiff.com/explore-films/
 
-- Developed the Explore Films page and its related frontend functionality.
-- Implemented the film browsing interface based on the provided designs.
-- Worked on the page layout and interactive elements.
-- Integrated the page into the WordPress environment.
+**Key Features:**
+
+- All Films Listing: Displays festival films with their relevant information and screening details.
+- Category Filtering: Filter films by festival categories and programme sections.
+- Venue Filtering: Find films based on their screening venues.
+- Date Filtering: Filter films according to their screening dates.
+- Film Search: Implemented search functionality to help visitors quickly find specific films.
+- Film Information: Displays film titles, directors, countries, release years, running times, film ratings and descriptions.
+- Screening Details: Displays screening dates and times for individual films, including multiple screening sessions where applicable.
 
 ### 02. Purchase Merchandise
+
+<img src="merchandise.png">
 
 **Page:** https://sgiff.com/purchase-merchandise/
 
 - Developed a custom merchandise purchasing page.
 - Implemented product selection and quantity management.
+- Implemented the promotion section and how many user can get promotion.
 - Worked on dynamic subtotal and total price calculations.
 - Developed custom form functionality for customer particulars and shipping information.
 - Implemented the purchasing interface and its related frontend interactions.
 
-### 03. Audience Choice Award
 
-**Page:** https://sgiff.com/audience-choice-award/
+### 04. Custom User Login, Registration & Favourite Films' Screening (2025 Version)
 
-- Developed the Audience Choice Award page.
-- Implemented the voting form interface.
-- Worked on form fields, validation and user interactions.
-- Developed the frontend structure based on the provided design.
+Developed a custom user authentication and favourite-film screening functionality for the 2025 festival website.
 
-### 04. Custom User Login, Registration & Favourite Films (2025 Version)
-
-Developed a custom user authentication and favourite-film functionality for the 2025 festival website.
+<img src="festival-schedule-2025.png">
 
 **Key Features:**
 
 - Custom user login and registration functionality.
 - User-specific data management.
-- Implemented a favourite-film feature for logged-in users.
-- Allowed users to save films to their personal favourite list.
-- Displayed saved films in each user's account.
-- Managed film information, including screening runtime and venue details, for the saved films.
+- Implemented a favourite-film's screening feature for logged-in users.
+- Allowed users to save screening to their personal favourite list.
+- Displayed saved screening in each user's account.
+- Managed screening information, including screening runtime and venue details, for the saved films.
 
 This functionality allowed registered users to manage their own favourite films and access their saved selections.
 
@@ -62,7 +66,7 @@ This functionality allowed registered users to manage their own favourite films 
 
 For the 2027 version, the film and user-related functionality was transitioned to Eventive.
 
-- Replaced the previous custom film and user account workflows with Eventive.
+- Replaced the previous custom film's screening and user account workflows with Eventive.
 - Adapted the website to work with the updated festival platform.
 - The custom login, registration and favourite-film functionality developed for the 2025 version was no longer used.
 
@@ -83,6 +87,7 @@ Developed multiple custom WordPress blocks using Advanced Custom Fields (ACF) to
 
 - Custom WordPress theme development and customization.
 - Custom PHP functionality.
+- Custom Form functionality.
 - Custom login and registration implementation.
 - User-specific favourite-film management.
 - Eventive platform integration.
@@ -93,10 +98,9 @@ Developed multiple custom WordPress blocks using Advanced Custom Fields (ACF) to
 
 ## Project Links
 
-| Page | Link |
+| Respentative Page | Link |
 |---|---|
 | Explore Films | https://sgiff.com/explore-films/ |
 | Purchase Merchandise | https://sgiff.com/purchase-merchandise/ |
-| Audience Choice Award | https://sgiff.com/audience-choice-award/ |
 
 **Note:** This project was developed collaboratively by three developers. The contributions described above focus on the pages and functionalities I primarily developed.
